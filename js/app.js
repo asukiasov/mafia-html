@@ -1,4 +1,4 @@
-var APP_VERSION = '1.0.2';
+var APP_VERSION = '1.0.3';
 
 var App = {
   state: null,

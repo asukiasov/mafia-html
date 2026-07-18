@@ -17,7 +17,8 @@
       "Bash(git remote *)",
       "Bash(node verify-doctor-heal-text.js)",
       "Bash(nohup python3 -m http.server 8080)",
-      "Bash(curl -s http://localhost:8080/index.html -o /dev/null -w \"%{http_code}\\\\n\")"
+      "Bash(curl -s http://localhost:8080/index.html -o /dev/null -w \"%{http_code}\\\\n\")",
+      "Bash(curl -s https://asukiasov.github.io/mafia-html/js/app.js)"
     ]
   }
 }
