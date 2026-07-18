@@ -111,6 +111,8 @@ body {
 
 .error-text { color: #ff5c5c; font-size: 13px; margin: -8px 0 12px; }
 
+.version-tag { text-align: center; color: var(--text-muted); font-size: 12px; margin-top: 12px; }
+
 .transition-screen {
   flex: 1;
   display: flex;

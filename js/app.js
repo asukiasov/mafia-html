@@ -1,3 +1,5 @@
+var APP_VERSION = '1.0.2';
+
 var App = {
   state: null,
   root: null

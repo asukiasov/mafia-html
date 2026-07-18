@@ -27,7 +27,8 @@ function renderDashboard() {
         '<div class="field-hint">' + namesPreview + '</div>' +
       '</div>' +
     '</div>' +
-    '<button class="btn-primary" id="startBtn" type="button">Начать</button>';
+    '<button class="btn-primary" id="startBtn" type="button">Начать</button>' +
+    '<div class="version-tag">ver. ' + APP_VERSION + '</div>';
 
   document.getElementById('playerCountMinus').addEventListener('click', function () {
     if (s.playerCount > 1) { s.playerCount--; renderDashboard(); }
