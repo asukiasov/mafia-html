@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(node verify-mafia.js)",
+      "Bash(npx playwright *)",
+      "Bash(node verify-full-game.js)",
+      "Bash(node verify-mafia-win-and-sound.js)",
+      "Bash(node verify-skip-dead.js)",
+      "Bash(pkill -f \"http.server 8080\")",
+      "Bash(node verify-fixes.js)",
+      "Bash(node gen-icon.js)",
+      "Bash(node verify-pwa.js)",
+      "Bash(git ls-remote *)",
+      "Bash(git init *)"
+    ]
+  }
+}
