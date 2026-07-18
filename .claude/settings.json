@@ -13,7 +13,9 @@
       "Bash(node gen-icon.js)",
       "Bash(node verify-pwa.js)",
       "Bash(git ls-remote *)",
-      "Bash(git init *)"
+      "Bash(git init *)",
+      "Bash(git remote *)",
+      "Bash(node verify-doctor-heal-text.js)"
     ]
   }
 }

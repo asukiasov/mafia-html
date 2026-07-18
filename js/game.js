@@ -1,7 +1,10 @@
 function resolveNight(state) {
   var victimIndex = state.night.victimIndex;
   var healedIndex = state.night.healedIndex;
-  var result = { victimName: null };
+  var result = {
+    victimName: null,
+    healedName: healedIndex !== null && healedIndex !== undefined ? state.players[healedIndex].name : null
+  };
 
   if (victimIndex !== null && victimIndex !== healedIndex) {
     state.players[victimIndex].alive = false;

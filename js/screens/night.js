@@ -190,6 +190,9 @@ function renderNightResult() {
   var text = result.victimName
     ? 'Этой ночью погиб(ла) ' + result.victimName
     : 'Этой ночью никто не погиб';
+  if (result.healedName) {
+    text += '<br>Доктор лечил(а) ' + result.healedName;
+  }
 
   App.root.innerHTML =
     '<div class="logo">🔫</div>' +
